@@ -1,0 +1,6 @@
+twikit
+openai
+python-dotenv
+twilio
+streamlit
+pandas
