@@ -104,7 +104,7 @@ while True:
     try:
         print("Scraping X for REAL user scams...")
         new_scams = []
-        queries = ['momo fraud', 'momo scam', 'mtn scam', 'mtm scammer', 'mobile money fraud']
+        queries = ['momo fraud', 'momo scam', 'mtn scam', 'mtm scammer', 'mobile money fraud', 'momo scammer number', 'momo fraudster']
         
         for query in queries:
             tweets = scrape_x(query, 5)
